@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Matt-ru/COMP3104/static/css/main.27ca76a1.css",
+    "main.js": "/Matt-ru/COMP3104/static/js/main.6ec3b8a8.js",
+    "static/js/453.963c96ea.chunk.js": "/Matt-ru/COMP3104/static/js/453.963c96ea.chunk.js",
+    "index.html": "/Matt-ru/COMP3104/index.html",
+    "main.27ca76a1.css.map": "/Matt-ru/COMP3104/static/css/main.27ca76a1.css.map",
+    "main.6ec3b8a8.js.map": "/Matt-ru/COMP3104/static/js/main.6ec3b8a8.js.map",
+    "453.963c96ea.chunk.js.map": "/Matt-ru/COMP3104/static/js/453.963c96ea.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.27ca76a1.css",
+    "static/js/main.6ec3b8a8.js"
+  ]
+}
